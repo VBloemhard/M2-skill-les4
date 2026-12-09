@@ -7,7 +7,7 @@ const button = document.getElementById("button");
 const nikita = document.getElementById("nikita");
 
 button.addEventListener("click", function(){
-    alert("Je hebt op me geklickt.")
+    alert("Je hebt op me geklickt. (button door Vincent)")
 });
 
 nikita.addEventListener("click", function(){
