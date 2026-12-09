@@ -6,5 +6,5 @@ hallo.style.color = "white";
 const button = document.getElementById("button");
 
 button.addEventListener("click", function(){
-    alert("Je hebt op me geklickt.")
+    alert("Je hebt op me geklickt. (button door Vincent)")
 });
